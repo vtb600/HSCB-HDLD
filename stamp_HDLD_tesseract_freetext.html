@@ -531,7 +531,7 @@ TIẾP NỐI của văn bản ở ảnh trước hay là một văn bản HOÀN 
 
 ${anhNote}
 
-NHIỆM VỤ: tìm dòng "Số:" (số hiệu văn bản, ví dụ "Số: 141/TB-CNBTN-TCHC") ở phần đầu trang. Đây LÀ
+NHIỆM VỤ: tìm dòng "Số:" (số hiệu văn bản, ví dụ "Số: 141 /2024/HDLD KXDTH") ở phần đầu trang. Đây LÀ
 số hiệu văn bản chính thức, KHÔNG phải số trang "1/4", "2/4"...
 
 QUY TẮC XÁC ĐỊNH VĂN BẢN MỚI (is_new_document_start):
@@ -546,7 +546,7 @@ Số hiệu văn bản của trang trước (nếu có): ${prevSo || "(không c�
 Hãy trả lời DUY NHẤT một object JSON (không thêm chữ nào khác, không dùng markdown fences):
 {
   "is_new_document_start": true hoặc false,
-  "so_van_ban_full": "toàn bộ chuỗi số hiệu đọc được sau chữ 'Số:', ví dụ '141/TB-CNBTN-TCHC'; để chuỗi rỗng nếu không đọc được",
+  "so_van_ban_full": "toàn bộ chuỗi số hiệu đọc được sau chữ 'Số:', ví dụ '141 /2024/HDLD KXDTH'; để chuỗi rỗng nếu không đọc được",
   "so_van_ban_so": "CHỈ phần số đứng trước dấu '/' đầu tiên, ví dụ '141'; để chuỗi rỗng nếu không có",
   "title": "tiêu đề/trích yếu ngắn gọn (chỉ điền nếu là trang đầu văn bản, nếu không để chuỗi rỗng)"
 }`;
